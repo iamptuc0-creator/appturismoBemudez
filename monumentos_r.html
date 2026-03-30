@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="bloque.css">
+    <link rel="stylesheet" href="pie.css">
+    <link rel="stylesheet" href="desplegabl.css">
+    <link rel="stylesheet" href="estilo.css">
+    <link rel="stylesheet" href="cabeza.css">
+
+</head>
+<body>
+
+  <!-- El checkbox controla el estado del menú -->
+    <input type="checkbox" id="btn-nav" class="checkbox-menu">
+
+    <!-- Botón para abrir (hamburguesa) -->
+    <header class="header">
+        <label for="btn-nav" class="btn-open">☰</label>
+    </header>
+
+    <!-- Menú lateral -->
+ <nav class="sidebar">
+        <div class="sidebar-header">
+            <h3>Carúpano</h3>
+            <label for="btn-nav" class="btn-close">✕</label>
+        </div>
+   <!-- Dentro del <nav class="sidebar"> -->
+<ul class="nav-links">
+    <li><a href="index.html">Inició</a></li>
+  
+    
+    <!-- Item con Submenú -->
+    <li class="item-has-submenu">
+        <input type="checkbox" id="sub-btn-1" class="sub-checkbox">
+        <label for="sub-btn-1" class="sub-label">
+            Destinos turísticos  <span class="arrow">▼</span>
+        </label>
+        
+        <ul class="submenu">
+            <li><a href="playas.html">Playas </a></li>
+            <li><a href="rios.html">Rios y lagunas</a></li>
+            <li><a href="plazas.html">Plazas </a></li>
+            <li><a href="parques..html">Parques </a></li>
+        </ul>
+    </li>
+
+      <li class="item-has-submenu">
+        <input type="checkbox" id="sub-btn-4" class="sub-checkbox">
+        <label for="sub-btn-4" class="sub-label">
+         Otros sitios de interés  <span class="arrow">▼</span>
+        </label>
+        
+        <ul class="submenu">
+      
+           
+            <li><a href="otros_s.html">Sitios historicos </a></li>
+            <li><a href="monumentos_r.html">Monumentos religiosos  </a></li>
+           
+        </ul>
+    </li>
+
+     <li class="item-has-submenu">
+        <input type="checkbox" id="sub-btn-2" class="sub-checkbox">
+        <label for="sub-btn-2" class="sub-label">
+           Alojamiento  <span class="arrow">▼</span>
+        </label>
+        
+        <ul class="submenu">
+            <li><a href="hoteles.html">Hoteles </a></li>
+            <li><a href="posadas.html">Posadas</a></li>
+          
+        </ul>
+    </li>
+
+    <li><a href="comidas_vrvidas.html">Alimentos y bebidas</a></li>
+ 
+
+      <li class="item-has-submenu">
+        <input type="checkbox" id="sub-btn-22" class="sub-checkbox">
+        <label for="sub-btn-22" class="sub-label">
+           Salud <span class="arrow">▼</span>
+        </label>
+        
+        <ul class="submenu">
+            <li><a href="salud.html">Centros de salud  </a></li>
+            <li><a href="farmacia.html">Farmacias </a></li>
+         
+        </ul>
+    </li>
+
+
+
+
+     <li><a href="segutidad.html">Seguridad</a></li>
+
+
+       <li class="item-has-submenu">
+        <input type="checkbox" id="sub-btn-3" class="sub-checkbox">
+        <label for="sub-btn-3" class="sub-label">
+           Transporte  <span class="arrow">▼</span>
+        </label>
+        
+        <ul class="submenu">
+            <li><a href="urbano.html">Ubano </a></li>
+        </ul>
+    </li>   
+      <li><a href="estacion_s.html">Estaciones de servicio    </a></li>
+</ul>
+    </nav>
+
+      <!-- img de cabeza -->
+<div class="contenedor-imagen">
+  <img src="virjem.webp" alt="Descripción de la imagen">
+</div>
+
+
+ 
+
+
+ 
+
+  <!-- modulo 2 -->
+<div class="pantalla-completa">
+
+    <article class="tarjeta-ubicacion">
+        <img src="virjem.webp" alt="Lugar" class="tarjeta-img">
+        
+        <div class="tarjeta-cuerpo">
+            <h3 class="tarjeta-nombre">Monumento de la  Virgen del Valle</h3>
+            <p class="tarjeta-direccion">Ubicado en la Redoma del Mercado municipal, Avenida Rómulo Gallegos de la cinta costera </p>
+            
+            <a href="https://www.google.com/maps/search/monumento+a+la+virgen+del+valle+carupano/@10.6702025,-63.2575929,17z?entry=ttu&g_ep=EgoyMDI2MDIxMS4wIKXMDSoASAFQAw%3D%3D" class="boton-visitar">
+                <svg class="icono-gps" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+                </svg>
+                Visitar
+            </a>
+        </div>
+    </article>
+</div>
+
+  <!-- modulo 2 -->
+<div class="pantalla-completa">
+    <article class="tarjeta-ubicacion">
+        <img src="santo2.jpeg" alt="Lugar" class="tarjeta-img">
+        
+        <div class="tarjeta-cuerpo">
+            <h3 class="tarjeta-nombre">Plaza San José Gregorio Hernández,</h3>
+            <p class="tarjeta-direccion">Guayacán de las Flores, específicamente frente a la Iglesia San Judas Tadeo, </p>
+            
+            <a href="#" class="boton-visitar">
+                <svg class="icono-gps" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+                </svg>
+                Visitar
+            </a>
+        </div>
+    </article>
+</div>
+
+
+  <!-- modulo 2 -->
+<div class="pantalla-completa">
+    <article class="tarjeta-ubicacion">
+        <img src="santo.JPG" alt="Lugar" class="tarjeta-img">
+        
+        <div class="tarjeta-cuerpo">
+            <h3 class="tarjeta-nombre">San Rafael Arcángel</h3>
+            <p class="tarjeta-direccion">plaza principal de la comunidad de Playa Grande</p>
+            
+            <a href="#" class="boton-visitar">
+                <svg class="icono-gps" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+                </svg>
+                Visitar
+            </a>
+        </div>
+    </article>
+</div>
+
+  <!-- modulo 2 -->
+<div class="pantalla-completa">
+    <article class="tarjeta-ubicacion">
+        <img src="santa rosa.jpeg" alt="Lugar" class="tarjeta-img">
+        
+        <div class="tarjeta-cuerpo">
+            <h3 class="tarjeta-nombre">Catedral Santa Rosa de Lima</h3>
+            <p class="tarjeta-direccion"> Entre las calles Independencia, Santa Rosa y Dominicci, Centro  histórico de Carúpano  ,</p>
+            
+            <a href="https://www.google.com/maps/place/Catedral+Santa+Rosa+de+Lima/@10.6695558,-63.2451295,17z/data=!3m1!4b1!4m6!3m5!1s0x8c33dd1f31d2f28b:0x493a44f56cdf58fa!8m2!3d10.6695558!4d-63.2451295!16s%2Fg%2F11bxfgp236?entry=ttu&g_ep=EgoyMDI2MDIxMS4wIKXMDSoASAFQAw%3D%3D" class="boton-visitar">
+                <svg class="icono-gps" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+                </svg>
+                Visitar
+            </a>
+        </div>
+    </article>
+</div>
+
+
+  <!-- modulo 2 -->
+<div class="pantalla-completa">
+    <article class="tarjeta-ubicacion">
+        <img src="santa catalina.jpeg" alt="Lugar" class="tarjeta-img">
+        
+        <div class="tarjeta-cuerpo">
+            <h3 class="tarjeta-nombre">Iglesia Santa Catalina de Siena</h3>
+            <p class="tarjeta-direccion">: Calle Güiria (cruce con Calle Bermúdez)</p>
+            
+            <a href="https://www.google.com/maps/place/Iglesia+Santa+Catalina+de+Siena/@10.6647862,-63.248053,17z/data=!3m1!4b1!4m6!3m5!1s0x8c33dd20fac00001:0x97777e26c2b611c9!8m2!3d10.6647862!4d-63.248053!16s%2Fg%2F11tgg7g7vm?entry=ttu&g_ep=EgoyMDI2MDIxMS4wIKXMDSoASAFQAw%3D%3D" class="boton-visitar">
+                <svg class="icono-gps" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+                </svg>
+                Visitar
+            </a>
+        </div>
+    </article>
+</div>
+
+
+<footer class="footer-institucional">
+  <div class="fila-logos">
+  <img src="ll1.png" alt="Logo 2">
+    <img src="l6.png" alt="Logo 6">
+     <img src="l5.png" alt="Logo 5">
+        <img src="l3.PNG" alt="Logo 3">
+     <img src="l4.png" alt="Logo 4">
+     <img src="l7.png" alt="Logo 7">
+       <img src="l9.PNG" alt="Logo 9">
+    <img src="l1.png" alt="Logo 1">
+    <img src="l8.png" alt="Logo 8">
+   
+  </div>
+</footer>
+
+
+
+
+</body>
+</html>
